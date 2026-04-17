@@ -23,5 +23,15 @@ type BeverageType = {
   base: BaseBeverageType;
   syrup: SyrupType;
   creamer: CreamerType;
+
+  // 🔥 ADD THESE
+  uid?: string;
+  userEmail?: string | null;
 };
-export type { BaseBeverageType, CreamerType, SyrupType, BeverageType };
+
+export type {
+  BaseBeverageType,
+  CreamerType,
+  SyrupType,
+  BeverageType,
+};
